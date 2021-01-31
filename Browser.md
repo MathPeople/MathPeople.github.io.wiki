@@ -1,0 +1,1 @@
+The role of the browser / What is a static site?
