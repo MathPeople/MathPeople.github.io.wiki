@@ -1,6 +1,8 @@
 # Welcome
 
-Hello, fellow mathematician! So you are interested in using this site to host a repository of questions? Welcome!
+First of all, you need to be authorized to make any changes to this site (all described in the [GitHub](https://github.com/MathPeople/MathPeople.github.io/wiki/GitHub) wiki). With that authorization comes the ceremonial title of math person, so congratulations.
+
+Hello, fellow math person! So you are interested in using this site to host a repository of questions? Welcome!
 
 This feature was designed for hosting qual prep seminars, but it could be tweaked to house other repositories of questions. We will focus on the intended use, however, in case you are reading this to find how to create a spot for your qual seminar on this site. First things first, make sure that you actually have to create a new qual. If your qual has been initialized then you don't have to follow the instructions here and can go straight to working on the problems (described in the [Making the Problems](https://github.com/MathPeople/MathPeople.github.io/wiki/Making-the-Problems) wiki).
 
