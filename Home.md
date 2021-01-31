@@ -31,7 +31,7 @@ Hopefully your interest in using this site for your qual prep seminar has been s
 
 More information about how everything works here can be found in the entries below:
 
-- browser: A little blurb about what the browser can and cannot do in relation to this project
+- [Power of the Browser](https://github.com/MathPeople/MathPeople.github.io/wiki/Power_of_the_Browser): A little blurb about what the browser can and cannot do in relation to this project
 - dataStorage: How to save the problems files you write using the TeX editor
 - fileFormat: Description of the format used by the problems files
 - newQual: How to create a spot for a new qual, giving a list of problems and a web page
