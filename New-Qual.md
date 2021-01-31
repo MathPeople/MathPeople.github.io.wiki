@@ -1,0 +1,1 @@
+I am a seminar leader. I know how computers work but I don't know how websites / GitHub works. How do I get my seminar here while minimizing my learning of new stuff?
