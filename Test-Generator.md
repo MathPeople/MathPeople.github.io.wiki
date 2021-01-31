@@ -1,0 +1,1 @@
+Not gonna lie, this is mostly so I can organize the ideas behind the test generator.
