@@ -31,11 +31,11 @@ Hopefully your interest in using this site for your qual prep seminar has been s
 
 More information about how everything works here can be found in the entries below:
 
-- [Power of the Browser](https://github.com/MathPeople/MathPeople.github.io/wiki/Power_of_the_Browser): A little blurb about what the browser can and cannot do in relation to this project
-- dataStorage: How to save the problems files you write using the TeX editor
-- fileFormat: Description of the format used by the problems files
-- newQual: How to create a spot for a new qual, giving a list of problems and a web page
-- testGenerator: How to configure the test generator for making practice tests
-- tex: How to use the TeX editor
+- [Power of the Browser](https://github.com/MathPeople/MathPeople.github.io/wiki/Power-of-the-Browser): A little blurb about what the browser can and cannot do in relation to this project
+- [Making Problems](https://github.com/MathPeople/MathPeople.github.io/wiki/Making-the-Problems): How to use the TeX editor to make and edit problems
+- [Saving the Problems](https://github.com/MathPeople/MathPeople.github.io/wiki/Saving-the-Problems): How to save the problems files you write using the TeX editor
+- [File Format](https://github.com/MathPeople/MathPeople.github.io/wiki/File-Format): Specification of the format used by the problems files
+- [XPath](https://github.com/MathPeople/MathPeople.github.io/wiki/XPath): How searching works
+- [Test Generator](https://github.com/MathPeople/MathPeople.github.io/wiki/Test-Generator): How to configure the test generator for making practice tests
+- [New Qual](https://github.com/MathPeople/MathPeople.github.io/wiki/New-Qual): How to create a spot for a new qual, including setting up the problems repository, making your own site, and linking to it from the home page
 - whatIsGitHub: How this site gets shared and put online
-- xpath: How searching works
