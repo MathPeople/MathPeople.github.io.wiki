@@ -38,4 +38,4 @@ More information about how everything works here can be found in the entries bel
 - [XPath](https://github.com/MathPeople/MathPeople.github.io/wiki/XPath): How searching works
 - [Test Generator](https://github.com/MathPeople/MathPeople.github.io/wiki/Test-Generator): How to configure the test generator for making practice tests
 - [New Qual](https://github.com/MathPeople/MathPeople.github.io/wiki/New-Qual): How to create a spot for a new qual, including setting up the problems repository, making your own site, and linking to it from the home page
-- whatIsGitHub: How this site gets shared and put online
+- [GitHub](https://github.com/MathPeople/MathPeople.github.io/wiki/GitHub): How this site gets shared and put online
