@@ -32,7 +32,7 @@ Hopefully your interest in using this site for your qual prep seminar has been s
 More information about how everything works here can be found in the entries below:
 
 - [Power of the Browser](https://github.com/MathPeople/MathPeople.github.io/wiki/Power-of-the-Browser): A little blurb about what the browser can and cannot do in relation to this project
-- [Making Problems](https://github.com/MathPeople/MathPeople.github.io/wiki/Making-the-Problems): How to use the TeX editor to make and edit problems
+- [Making the Problems](https://github.com/MathPeople/MathPeople.github.io/wiki/Making-the-Problems): How to use the TeX editor to make and edit problems
 - [Saving the Problems](https://github.com/MathPeople/MathPeople.github.io/wiki/Saving-the-Problems): How to save the problems files you write using the TeX editor
 - [File Format](https://github.com/MathPeople/MathPeople.github.io/wiki/File-Format): Specification of the format used by the problems files
 - [XPath](https://github.com/MathPeople/MathPeople.github.io/wiki/XPath): How searching works
