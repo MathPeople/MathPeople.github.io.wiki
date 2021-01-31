@@ -1,1 +1,0 @@
-I've heard about it but have successfully avoided it until now. How do I use it while still somehow avoiding it because I don't like learning new computer stuff?

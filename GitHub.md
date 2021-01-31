@@ -1,0 +1,1 @@
+I've heard about it but have successfully avoided it until now because I don't like unnecessarily learning new computer stuff. How do I use Git while still somehow avoiding learning how to use Git?
