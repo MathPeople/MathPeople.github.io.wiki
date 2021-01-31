@@ -1,1 +1,1 @@
-How do I make / edit a problem?
+Forget about GitHub, how do I simply make / edit a problem?
