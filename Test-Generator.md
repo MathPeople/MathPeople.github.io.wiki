@@ -1,1 +1,1 @@
-Not gonna lie, this is mostly so I can organize the ideas behind the test generator.
+Not gonna lie, this is mostly so I can organize the ideas behind the test generator (which is not yet built).
