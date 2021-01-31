@@ -33,7 +33,6 @@ More information about how everything works here can be found in the entries bel
 
 - [Power of the Browser](https://github.com/MathPeople/MathPeople.github.io/wiki/Power-of-the-Browser): A little blurb about what the browser can and cannot do in relation to this project
 - [Making the Problems](https://github.com/MathPeople/MathPeople.github.io/wiki/Making-the-Problems): How to use the TeX editor to make and edit problems
-- [Saving the Problems](https://github.com/MathPeople/MathPeople.github.io/wiki/Saving-the-Problems): How to save the problems files you write using the TeX editor
 - [File Format](https://github.com/MathPeople/MathPeople.github.io/wiki/File-Format): Specification of the format used by the problems files
 - [XPath](https://github.com/MathPeople/MathPeople.github.io/wiki/XPath): How searching works
 - [Test Generator](https://github.com/MathPeople/MathPeople.github.io/wiki/Test-Generator): How to configure the test generator for making practice tests
