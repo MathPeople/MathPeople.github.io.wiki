@@ -6,7 +6,7 @@ This editor page allows you to enter a problem/solution pair in LaTeX (ish) and 
 
 If you are writing a problem for a specific qual which is supported on this site, be sure to enter which qual before you do any work. This will make sure all the problems corresponding to that qual are loaded, all the existing metainformation is set up, and it will help with avoiding naming conflicts. See the [New Qual](https://github.com/MathPeople/MathPeople.github.io/wiki/New-Qual) wiki if your qual has not been initialized -- the qual must be initialized before it can be accessed in the editor.
 
-## Data Storage
+## Creating and Saving
 
 The primary purpose of this editor is to create a folder of files, one file for each problem, which you download to your computer and then upload to GitHub where they become part of the site. There are a few levels of storage between a blank page and a finished online problems folder, so we describe them here.
 
@@ -14,7 +14,7 @@ The primary purpose of this editor is to create a folder of files, one file for 
 
 When you are on the TeX editor page you have a copy of the active problems repository loaded at all times, stored by id. At first this is empty, but you can import a qual and once you do that you will have that qual's problems loaded. Most of these problems are inactive, just sitting in the  background (the javascript engine powering your browser), but there is always one active problem. The active problem is the one which is displayed in the GUI. Clicking the `Clear/New Problem` button blurs the currently active problem (not erasing it, it just loses the focus) and focuses on a problem with id `changeMe`, then it resets all the data in the GUI/active problem to be blank. Unless the previously active problem also had the id `changeMe` it will not be lost in this process but will instead be stored and accessible by whatever id it has.
 
-When it is asked to save problems, this editor ignores a problem if its id is `changeMe`, which is also what it starts a blank problem as. If you don't want to lose the problem then you have to change the id by entering a new id into the id box. There are two potential effects of this: if you choose a not-yet-used id, the editor will rename the active problem to that new id. You can even tell if the id you enter is in use because the box will offer suggestions for every problem id which is already in use. If you don't enter one of those suggestions then you will have entered a new id.
+When it is asked to save problems, this editor ignores a problem if its id is `changeMe`, which is also what it starts a blank problem as. If you don't want to lose the problem then you have to change the id by entering a new id into the id box. There are two potential effects of entering a new id: if you choose a not-yet-used id, the editor will rename the active problem to that new id. You can even tell if the id you enter is in use because the box will offer suggestions for every problem id which is already in use. If you don't enter one of those suggestions then you will have entered a new id.
 
 The other case is that you enter the id of an existing problem. This does not overwrite/erase anything (as long as the active problem has an id other than `changeMe`) and it does not rename anything. Instead it switches the focus from the previously active problem to the problem you just entered. Behind the scenes it moves the previously focused problem into the background with all the other background problems, stored by its id (unless that id is `changeMe`, in which case it is just lost), and then fetches the problem under the newly entered id and brings it to focus.
 
@@ -22,7 +22,7 @@ If for some reason you want to completely erase a problem, you can do so by rena
 
 ### Standalone Problem
 
-You can write problems and save them one at a time. Click the `save` button and this site will generate a file containing the active problem and will offer it to you to save somewhere on your computer. This is the simplest way to obtain a single problem file. The downside to this is that you have to manually add the problem id to the `problemsList.txt` file, and then repeat this process with each new problem you write. There is no reason you should ever manually alter the `problemsList.txt` file, so don't use this `save` button if you are trying to directly add to the repository. This button is more for if a student works on a single problem and wants to send their work to the seminar instructor so the instructor can add it to the repository.
+You can write problems and save them one at a time. Click the `save` button and this site will generate a file containing the active problem and will offer it to you to save somewhere on your computer. The contents of this file are what is visible in the code out area. This is the simplest way to obtain a single problem file. The downside to this is that you have to manually add the problem id to the `problemsList.txt` file, and then repeat this process with each new problem you write. There is no reason you should ever manually alter the `problemsList.txt` file, so don't use this `save` button if you are trying to directly add to the repository. This button is more for if a student works on a single problem and wants to send their work to the seminar instructor so the instructor can add it to the repository.
 
 ### Problem in a Qual
 
@@ -87,3 +87,9 @@ This works well enough, but it is annoying to have to keep that list around ever
 Being stored in local storage, this soft rename persists as long as we don't clear browser memory. That way we don't have to keep remembering who is who. Our browser just tells us. We only have to enter it the first time we use the site, or at least the first time on a fresh browser; we do have to enter it again with each new device we use.
 
 To actually do a soft rename, just enter `metaName optionName custom name`. Anything after the space following `optionName` is inserted as the soft rename (this does not need to follow nodeName sytax). These soft renames are stored by qual, so you will have to import the qual in the editor before you can do the rename (not necessary if the rename is done from the qual's page, where the appropriate qual is automatically imported, as opposed to the editor). Soft renames across the various quals won't interfere with each other but they are shared between the editor and the qual page.
+
+# Searching
+
+Metainformation is useful because it is how we organize our problems. This editor lets you see that live in the list view section. The list here shows every problem loaded along with all assigned metainformation on each problem.
+
+Apart from just seeing all the metainformation at once, there is also a search feature. This is the same one that is offered on the qual sites. See the [XPath](https://github.com/MathPeople/MathPeople.github.io/wiki/XPath) wiki for an introduction on how to structure the searches. Enter an XPath to search and the list will show you which problems match and which do not.
