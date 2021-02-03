@@ -88,8 +88,18 @@ Being stored in local storage, this soft rename persists as long as we don't cle
 
 To actually do a soft rename, just enter `metaName optionName custom name`. Anything after the space following `optionName` is inserted as the soft rename (this does not need to follow nodeName sytax). These soft renames are stored by qual, so you will have to import the qual in the editor before you can do the rename (not necessary if the rename is done from the qual's page, where the appropriate qual is automatically imported, as opposed to the editor). Soft renames across the various quals won't interfere with each other but they are shared between the editor and the qual page.
 
-# Searching
+# View All Problems at Once
 
 Metainformation is useful because it is how we organize our problems. This editor lets you see that live in the list view section. The list here shows every problem loaded along with all assigned metainformation on each problem.
 
+## Searching
+
 Apart from just seeing all the metainformation at once, there is also a search feature. This is the same one that is offered on the qual sites. See the [XPath](https://github.com/MathPeople/MathPeople.github.io/wiki/XPath) wiki for an introduction on how to structure the searches. Enter an XPath to search and the list will show you which problems match and which do not.
+
+## Controlling List View
+
+The list is sorted first by match to the search XPath and then alphabetically by problem id. The editor offers no control over that, but it does offer control over which columns are displayed. Initially there is one column for each metainformation class discovered in the problems files.
+
+If this gives an overwhelmingly wide table, you can choose to hide some columns should you so desire. Enter the title of the column into the toggle input and the editor will toggle whether that column is shown or hidden.
+
+If you hide a column and later decide to show it, but you don't remember exactly what it was called, you can always see the whole list of metainformation tags and values used in the metainformation section.
