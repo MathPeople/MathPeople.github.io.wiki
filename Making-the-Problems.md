@@ -98,7 +98,7 @@ Apart from just seeing all the metainformation at once, there is also a search f
 
 ## Controlling List View
 
-The list is sorted first by match to the search XPath and then alphabetically by problem id. The editor offers no control over that, but it does offer control over which columns are displayed. Initially there is one column for each metainformation class discovered in the problems files.
+The list is sorted first by match to the search XPath and then alphabetically by problem id. The editor does not currently offer control over this ordering, but it does offer control over which columns are displayed. Initially there is one column for each metainformation class discovered in the problems files.
 
 If this gives an overwhelmingly wide table, you can choose to hide some columns should you so desire. Enter the title of the column into the toggle input and the editor will toggle whether that column is shown or hidden.
 
