@@ -147,6 +147,10 @@ This one first collects all problems and then uses the difficulty as a weight to
 
 This one chooses part A problems with mostly equal probability, but it favors measure theory questions. Moreover it favors easy measure theory questions more than it favors hard measure theory questions. If we happen to have a really hard measure theory problem, one which has been given a difficulty of more than 10, then the weight is cutoff at 0 and that problem is given no advantage for involving measure theory. It is still possible to choose that problem, but only through the second set where it is treated equally along with the rest of the part A problems.
 
+There may potentially be conflicts with metainformation names and arithmetic operations. For example, it is possible to have a metainformation named `meta-name` which uses the same symbol as arithmetic subtraction. What happens in this case? In processing the `weight` attribute, the generator first runs through all known metainformation and replaces the appropriate substrings with the value of that piece of metainformation on the problem being considered. In this example, every occurrence of `@meta-name` in the `weight` attribute is replaced by the string `(#)` where `#` is the actual number of that metainformation on that problem. After all these replacements are done it evaluates the remaining expression and gets a number out of it which it assigns as the weight to the problem.
+
+A side effect of this process is that unrecognized scale metainformation in a `weight` attribute will not be replaced by the default value of 0 but will instead throw a compilation error, because the corresponding string won't get replaced by a number and so can't be processed.
+
 ### Weighting Subsections
 
 Weighting subsections is similar to weighting questions; an example of a weighted subsection is
@@ -165,6 +169,8 @@ Weighting subsections is similar to weighting questions; an example of a weighte
 ```
 
 This configuration favors σ-algebra questions more than a configuration which just chooses from all measure theory questions, but it does not force σ-algebras into every test it generates. The exact behavior is that 2/3 of the time it forces a σ-algebra question, while the remaining 1/3 of the time it chooses measure theory questions with equal distribution.
+
+Subsection weights are constant; they don't have the metainformation-fetching feature that question weights do.
 
 ## Grouping Problems to Avoid Duplicates
 
