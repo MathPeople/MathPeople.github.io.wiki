@@ -217,8 +217,8 @@ If we add the `force` attribute to our group node, like `<group force="">...</gr
 
 For example, if we have a piece of metainformation called `testViability` and we use the value `bad` to mean it is a bad test question, we can respect that decision in our test configuration file by adding the group
 ```
-<group>
-    <question xpath="//testViability/bad" force=""/>
+<group force="">
+    <question xpath="//testViability/bad"/>
 </group>
 ```
 
