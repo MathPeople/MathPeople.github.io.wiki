@@ -1,10 +1,8 @@
 The test generator is a major feature of this website. A test author makes a test configuration file (an XML file) which designs a type of test. The test generator then takes that configuration and generates random tests by choosing from the problems repository problems which match the configuration requirements. This wiki is about how the configuration files are structured and used. You may want to see the [XPath](https://github.com/MathPeople/MathPeople.github.io/wiki/XPath) wiki for an introduction on using XPath to organize/select problems based on their metainformation.
 
-Note that tests only ask questions which have answers, so the test generator will only pull from problems which have solutions (at the problem file level). This does not mean that a solution needs to be written, only that the problem needs to have been saved in pair mode and not solo act mode. Solo act mode does not include a place for a solution so these files will be ignored by the test generator. In a (pair mode) problem the spot for a solution can be empty or not and the test generator won't care.
+The test generator will not show the solution of any problem when typesetting the practice test it generates. It only displays the question part of the problem, withholding the metainformation and solution. Also in this wiki we try to use "problem" to mean the problem as it exists in the repository and "question" to mean what is ultimately displayed in the finished practice test.
 
-On a related note, it probably goes without saying but the test generator will not show the solution of any problem when typesetting the practice test it generates. It only displays the question part of the problem, withholding the metainformation and solution. Also in this wiki we try to use "problem" to mean the problem as it exists in the repository and "question" to mean what is ultimately displayed in the finished practice test.
-
-Also the test generator will not duplicate a question. This baseline duplication avoidance algorithm is on problem id only, though; we will see later how to do more sophisticated duplication avoidance.
+The test generator will not duplicate a question. This baseline duplication avoidance algorithm is on problem id only, though; we will see later how to do more sophisticated duplication avoidance.
 
 With all the power available in making test configuration files, it is not guaranteed that a test will be possible to match all the requirements. If the generator cannot make a test to satisfy your configuration, it will try telling you what went wrong.
 
@@ -210,3 +208,18 @@ For example, suppose that we want 60% of the tests using our template to absolut
 ```
 
 On 60% of the tests generated with this configuration the first section will be used, collecting all problems marked with the argument principle topic into a group together. In these tests, if an argument principle question is chosen then all the rest of the argument principle problems will be made unavailable to the rest of the test. On the remaining 40% of the tests the second section will be chosen, which leads to an empty group and so has no effect on the test. Thus we have FTC grouping but only 60% of the time.
+
+## Excluding Problems from Consideration
+
+In any given test configuration there will likely be problems which we do not want anywhere on the test. While it is possible to do this with proper XPath choices alone, it is annoying to have to explicitly tell each question to ignore the same batch of problems. We can extend the group feature to handle this situation more conveniently.
+
+If we add the `force` attribute to our group node, like `<group force="">...</group>`, the generator will first compile the group to collect all the problems listed in it in the same way as regular groups. Instead of waiting for one of those problems to be chosen before removing them from the pool of available problems, however, the `force` attribute means remove the group's problems from the list of available problems before choosing any questions to put on the test.
+
+For example, if we have a piece of metainformation called `testViability` and we use the value `bad` to mean it is a bad test question, we can respect that decision in our test configuration file by adding the group
+```
+<group>
+    <question xpath="//testViability/bad" force=""/>
+</group>
+```
+
+Any test made from this configuration will not include a question which was marked as a bad test question.
