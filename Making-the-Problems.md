@@ -18,7 +18,9 @@ When it is asked to save problems, this editor ignores a problem if its id is `c
 
 The other case is that you enter the id of an existing problem. This does not overwrite/erase anything (as long as the active problem has an id other than `changeMe`) and it does not rename anything. Instead it switches the focus from the previously active problem to the problem you just entered. Behind the scenes it moves the previously focused problem into the background with all the other background problems, stored by its id (unless that id is `changeMe`, in which case it is just lost), and then fetches the problem under the newly entered id and brings it to focus.
 
-If for some reason you want to completely erase a problem, you can do so by renaming it to `changeMe`. Do not do this to any problem you care about. The editor ignores any problem with id `changeMe` when either saving or autosaving, so this effectively takes the problem out of the realm of the editor's consideration (i.e. erases it). If you navigate to a different problem now then the problem marked `changeMe` will be lost upon populating the GUI with the named problem's data. Alternatively, clicking the `Clear/New Problem` button at this point will erase all the data in the `changeMe` problem and it will be no longer retrievable.
+### Erasing Problems
+
+You can erase the active problem by clicking on the erase button. This button only appears when there is no content in the problem. If you want to erase a problem, empty the tex contents and the button will appear up by the id. Click it and the problem will be erased.
 
 ### Standalone Problem
 
@@ -76,7 +78,7 @@ It is important that you know how metainformation is stored in order to fully un
 
 Metainformation is read from the problem files and the GUI options are populated into the editor upon loading a qual -- this is one reason why you should load a qual before working on the problems for that qual. If you want to add new metainformation, there are tools in the metainformation section for that. These additions persist only if you use them in a problem in your qual. Doing so makes them automatically load in when the qual is loaded. This means don't spend a lot of time creating a lot of options for metainformation and then close the browser before using the options -- they will be lost if they are not used in a problem somewhere and saved in the problems files.
 
-There are no tools for erasing metainformation because there don't need to be erased in order to disappear. Any metainformation which is not in use will not be saved. If you remove all references to a certain metainformation option or type and want the associated GUI element to disappear, save your work and reload the page. It will not be found so the editor won't make a GUI option for it.
+There are no tools for erasing metainformation because there don't need to be erased in order to disappear. Any metainformation which is not in use will not be saved. If you remove all references to a certain metainformation option or type then it will be removed from the GUI.
 
 ## Renaming Metainformation
 
