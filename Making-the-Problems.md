@@ -56,7 +56,9 @@ Everything is ultimately saved in XML on this site, so values have to follow xml
 
 ### Problem/Solution or Solo Act?
 
-The intended purpose of this tool is to write problem/solution pairs, but sometimes you may want to write something which more naturally exists on its own, like a summary of some topic or theorem. There is a button to toggle between pair mode and solo mode. Solo mode basically just writes everything into the problem slot and hides the solution spot upon displaying.
+The intended purpose of this tool is to write problem/solution pairs, but sometimes you may want to write something which more naturally exists on its own, like a summary of some topic or theorem. There is a button to toggle between pair mode and solo mode. Solo mode does not store a solution node in the problem file. If a problem file is encountered which has no solution node, that problem is considered to be in solo mode.
+
+When switching to solo mode, the solution of the active problem is erased. Understandably this can cause extreme frustration if it was done in error. To mitigate losses, any time a solution is erased from this button press a little box is added at the bottom of the page in the data recovery zone (which only appears when necessary). This box contains the tex which used to be the solution but which got erased. At least with that you can copy and paste it back in should you accidentally switch to solo mode on a problem which is supposed to be in pair mode.
 
 # Metainformation
 
