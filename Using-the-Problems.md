@@ -8,7 +8,7 @@ Assuming you have created and populated a problems repository (and organized it 
 
 To do anything mentioned in this wiki entry requires importing a qual and initializing the javascript. This is done by adding these two elements to the document's head:
 ```
-<link rel="problems-repository" href="path to repository">
+<link rel="problems-repository" href="qualName">
 <script type="text/javascript" href="/scripts/problems.js"></script>
 ```
 
