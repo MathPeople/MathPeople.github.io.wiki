@@ -46,6 +46,8 @@ This will only give the questions of the matched problems, hiding the solutions.
 
 Sometimes the list of problems we give will still be big, and it might benefit our students to be able to filter them. Adding the attribute `problems-repository-searchable` (with any value) puts in a little XPath search bar. When a value is entered, that is used to filer the problems and any nonmatches are hidden. This can help students manage the list of problems we present to them.
 
+The search bar will be set up with the value of the `problems-repository-searchable` attribute. Leaving it as a blank string `""` will hide all problems, whereas setting it to wildcard `"*"` will show all problems.
+
 # Practice Tests
 
 Another use of the problems, besides just showing them, is to use them for practice tests. Add an element like this:
