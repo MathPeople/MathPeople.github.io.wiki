@@ -25,4 +25,6 @@ The other key feature of static sites, which is more important for you the end u
 
 # Local Hosting
 
-Sometimes you need to host the site locally, like if you are making and testing changes to it. This is done with Jekyll's `bundle exec jekyll serve`, whatever that is.
+As with other GitHub pages sites, the backend for parsing/display is supported by [Jekyll](https://jekyllrb.com/). With a local installation of Ruby, it is possible to compile and display the website source files exactly as they would appear on the website itself. This has two major advantages: firstly, changes are instantaneous rather than delayed by a minute or two; secondly, any changes/bugs that break functionality will not affect the main website. For the latter reason (if not the first,) developers should alter and test the website locally before pushing to the main branch. 
+
+More information about how to set up local parsing of the website can be found [here](https://jekyllrb.com/docs/). Once initial setup is done, one opens a terminal in the root directory of the local website files and runs the command `bundle exec jekyll serve`. This will cause the website to be displayed/hosted locally, and it can be accessed by using the browser link [http://localhost:4000/](http://localhost:4000/).
